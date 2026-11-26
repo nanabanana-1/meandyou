@@ -1,5 +1,5 @@
-# duo tr★cker <3
-**🔗 Live demo:** [nanabanana-1.github.io/duo-tracker](https://nanabanana-1.github.io/duo-tracker/)
+# me ★nd you <3
+**🔗 Live demo:** [nanabanana-1.github.io/meandyou](https://nanabanana-1.github.io/meandyou/)
 ────୨ৎ────
 um site simples criado para mim e meu namorado, com o objetivo de deixar os treinos mais didaticos para mmim e ele, alem de uma bboa forma de estudar html, css e js :)
 
